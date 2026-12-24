@@ -1,0 +1,10 @@
+{
+  "java.debug.settings.console": "internalConsole",
+  "java.debug.settings.vmArgs": "-Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 --enable-native-access=ALL-UNNAMED",
+  "workbench.colorCustomizations": {
+    "[Monokai Dimmed]": {
+      "debugConsole.infoForeground": "#D4D4D4"
+    }
+  },
+  "java.configuration.updateBuildConfiguration": "interactive"
+}
